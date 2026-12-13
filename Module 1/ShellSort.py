@@ -5,7 +5,7 @@ n  = len(A)
 
 interval =  n //2 
 
-while interval >-1:
+while interval >-1  :
 
     for i in range(interval,n):
         temp = A[i]
