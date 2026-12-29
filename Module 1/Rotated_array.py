@@ -1,0 +1,26 @@
+def rotation(a, n ,a_size):
+    for i in range (n):
+        rotate (a, a_size)
+
+def rotate(a, a_size):
+    temp = a[0]
+    for i in range(a_size - 1):
+        a[i] = a[i + 1]
+    a[a_size - 1] = temp
+
+def printArray(a, a_size):
+    for i in range(a_size):
+        print("%d" % a[i], end=" ")
+    print("\n")
+
+
+
+# Driver code
+
+a= [12 ,55,1,22,54, 2, 3, 4, 5, 6]
+print("Given array is:\n")
+
+printArray(a,len(a))
+print("Rotated array is:\n")
+rotation(a, 2, len(a))
+printArray(a,len(a))
